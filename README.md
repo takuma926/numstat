@@ -9,7 +9,7 @@
 リポジトリをクローンして実行権限を付与することで、利用できます。
 
 ```
-$ git clone [https://github.com/takuma926/numstat.git](https://github.com/takuma926/numstat.git)
+$ git clone https://github.com/takuma926/numstat.git
 $ cd numstat
 $ chmod +x numstat
 ```
