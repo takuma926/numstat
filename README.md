@@ -49,14 +49,14 @@ $ seq 5 | ./numstat -s
 ```
 $ echo "あ" | ./numstat
 Error: Invalid input 'あ'
-$ echo$?
+$ echo $?
 1
 ```
 
 ```
 $ echo "" | ./numstat
 Error: No numeric input provided
-$ echo$?
+$ echo $?
 1
 ```
 
