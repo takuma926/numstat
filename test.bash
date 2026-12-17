@@ -1,5 +1,5 @@
 #!/bin/bash
-# SPDX-FileCopyrightText: 2026 鈴木 逞馬
+# SPDX-FileCopyrightText: 2026 Suzuki Takuma
 # SPDX-License-Identifier: BSD-3-Clause
 
 ng () {
